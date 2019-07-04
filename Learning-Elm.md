@@ -3,7 +3,12 @@ Here we collect all the useful materials for people willing to learn Elm
 and contribute to the project.
 
 ## Links 
+
 Official Elm website and documentation https://elm-lang.org/
+
+Quick Elm Syntax https://elm-lang.org/docs/syntax
+
+Online Playground https://ellie-app.com/new
 
 ## Video
 ### Elm introductions
