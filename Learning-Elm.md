@@ -24,9 +24,15 @@ Developer Happiness on the Front End with Elm
 ### Deep dive
 
 
-Elm Europe 2017 - Evan Czaplicki - The life of a file
+"The life of a file" Evan Czaplicki
 
 [![Alt "The life of a file" ](https://img.youtube.com/vi/XpDsk374LDE/0.jpg)](https://www.youtube.com/watch?v=XpDsk374LDE)
+
+"Scaling Elm Apps" Richard Feldman 
+
+[![Alt "The life of a file" ](https://img.youtube.com/vi/DoA4Txr4GUs/0.jpg)](https://www.youtube.com/watch?v=DoA4Txr4GUs)
+
+
 
 "Making Impossible States Impossible" by Richard Feldman
 
