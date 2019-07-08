@@ -38,3 +38,7 @@ Developer Happiness on the Front End with Elm
 
 [![Alt "Making Impossible States Impossible" ](https://img.youtube.com/vi/IcgmSRJHu_8/0.jpg)](https://www.youtube.com/watch?v=IcgmSRJHu_8)
 
+"Solving the Boolean Identity Crisis" by Jeremy Fairbank
+
+[![Alt "Solving the Boolean Identity Crisis" ](https://img.youtube.com/vi/6TDKHGtAxeg/0.jpg)](https://www.youtube.com/watch?v=6TDKHGtAxeg)
+
